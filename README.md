@@ -48,4 +48,4 @@ Currently focused on:
 
 ### Contact 
 
-[Telegram](https://t.me/Lilarshii) · [LinkedIn](https://www.linkedin.com/in/arshia-gharedaghi-655224348/) · [arshiagharedaghi9@gmail.com](mailto:arshiagharedaghi9@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/arshia-gharedaghi-655224348/) · [arshiagharedaghi9@gmail.com](mailto:arshiagharedaghi9@gmail.com)
