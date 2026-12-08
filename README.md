@@ -1,6 +1,6 @@
 
 
-**Backend Developer · Java  / Python**
+**Backend Developer**
 
 I care about how backend systems are **designed, tested, evolved, and maintained** — not just whether they work.
 
